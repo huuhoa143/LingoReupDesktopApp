@@ -6,8 +6,8 @@
 - Tải app: https://lingoreup.com/vi/download
 - Bảng giá (dùng thử miễn phí 3 ngày): https://lingoreup.com/vi/pricing
 
-Repo này chỉ chứa **bản cài** và **feed tự cập nhật** của app — mã nguồn không công khai. Bản Windows phát hành sau bản Mac, nên một vài phiên bản chỉ có file cho macOS; trang tải xuống luôn trỏ tới bản cài mới nhất của từng nền tảng.
+Repo này chỉ chứa **bản cài** và **feed tự cập nhật** của app — mã nguồn không công khai. Mỗi phiên bản ra cùng lúc cho macOS và Windows; trang tải xuống luôn trỏ tới bản cài mới nhất của từng nền tảng. Lịch sử thay đổi: https://lingoreup.com/vi/changelog
 
 ---
 
-**LingoReup** is a desktop app for macOS and Windows that uses AI to translate, subtitle and dub videos. This repository only hosts installers and the auto-update feed. Website: https://lingoreup.com
+**LingoReup** is a desktop app for macOS and Windows that uses AI to translate, subtitle and dub videos. This repository only hosts installers and the auto-update feed. Website: https://lingoreup.com · Changelog: https://lingoreup.com/en/changelog · Chrome extension: https://chromewebstore.google.com/detail/lingoreup-grabber/hkamhjdegdhdcmbcmnbgajnjecchoeoa
